@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oxirpjrq5e77"
-path="res://.godot/imported/r.png-79d6d2743ba17bfa10a16d5dff82eea5.ctex"
+uid="uid://c22psnaouq31f"
+path="res://.godot/imported/Office(Bent).png-1cc8fa3dc63b019c077c0db649e27f70.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://r.png"
-dest_files=["res://.godot/imported/r.png-79d6d2743ba17bfa10a16d5dff82eea5.ctex"]
+source_file="res://Sprites/Office(Bent).png"
+dest_files=["res://.godot/imported/Office(Bent).png-1cc8fa3dc63b019c077c0db649e27f70.ctex"]
 
 [params]
 

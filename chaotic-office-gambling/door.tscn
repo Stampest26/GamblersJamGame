@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://7wp12dy8l87d"]
+
+[ext_resource type="Script" uid="uid://i41nfkj5jmah" path="res://door.gd" id="1_v6xrn"]
+[ext_resource type="Texture2D" uid="uid://d3l54cjsxnvgn" path="res://Sprites/Door Sprite (1).png" id="2_0phs7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_told4"]
+size = Vector2(256, 441)
+
+[node name="Door" type="Area2D" unique_id=1795744225]
+script = ExtResource("1_v6xrn")
+
+[node name="DoorSprite" type="Sprite2D" parent="." unique_id=260604526]
+texture = ExtResource("2_0phs7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1719221400]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_told4")
+
+[node name="DoorEvent" type="Timer" parent="." unique_id=1614635485]
+
+[connection signal="timeout" from="DoorEvent" to="." method="_on_door_event_timeout"]
