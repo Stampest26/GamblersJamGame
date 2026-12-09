@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://bh1t6a5hxcbw8" path="res://game_manager.gd" id="1_h2yge"]
 [ext_resource type="Texture2D" uid="uid://c22psnaouq31f" path="res://Office(Bent).png" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://coyay0juwonc2" path="res://cameraMovement.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://bj00nhpjjjp65" path="res://player_input_manager.gd" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://tspgjw0bmcjj" path="res://rose.tscn" id="4_1bvp3"]
+[ext_resource type="Texture2D" uid="uid://cil407kkfv4kf" path="res://Water Cooler.png" id="5_7mycd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dojnb"]
 size = Vector2(168, 647)
@@ -11,6 +14,9 @@ size = Vector2(168, 647)
 
 [node name="GameManager" type="Node2D" parent="." unique_id=705769079]
 script = ExtResource("1_h2yge")
+
+[node name="PlayerInputManager" type="Node2D" parent="." unique_id=2035328240]
+script = ExtResource("2_lquwl")
 
 [node name="Office(bent)" type="Sprite2D" parent="." unique_id=647950536]
 scale = Vector2(2, 2)
@@ -34,6 +40,15 @@ position = Vector2(420, -2)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/RightCollider" unique_id=1285978517]
 position = Vector2(74, -1.5)
 shape = SubResource("RectangleShape2D_dojnb")
+
+[node name="HeldObject" type="Sprite2D" parent="Camera2D" unique_id=1310422758]
+position = Vector2(237, 155)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("5_7mycd")
+
+[node name="Rose" parent="." unique_id=1650330931 instance=ExtResource("4_1bvp3")]
+position = Vector2(370, -71)
+scale = Vector2(0.2, 0.2)
 
 [connection signal="mouse_entered" from="Camera2D/LeftCollider" to="Camera2D" method="_on_left_collider_mouse_entered"]
 [connection signal="mouse_exited" from="Camera2D/LeftCollider" to="Camera2D" method="_on_left_collider_mouse_exited"]
