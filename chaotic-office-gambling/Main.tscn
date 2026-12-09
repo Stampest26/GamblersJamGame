@@ -1,3 +1,41 @@
 [gd_scene format=3 uid="uid://bnfdstbfs63f"]
 
-[node name="Node2D" type="Node2D" unique_id=1592434392]
+[ext_resource type="Script" uid="uid://bh1t6a5hxcbw8" path="res://game_manager.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://c22psnaouq31f" path="res://Office(Bent).png" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://coyay0juwonc2" path="res://cameraMovement.gd" id="2_0xm2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dojnb"]
+size = Vector2(168, 647)
+
+[node name="Main" type="Node2D" unique_id=519082967]
+
+[node name="GameManager" type="Node2D" parent="." unique_id=705769079]
+script = ExtResource("1_h2yge")
+
+[node name="Office(bent)" type="Sprite2D" parent="." unique_id=647950536]
+scale = Vector2(2, 2)
+texture = ExtResource("1_ig7tw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1371491240]
+script = ExtResource("2_0xm2m")
+scrollSpeed = 300.0
+maxDistance = 1240.0
+
+[node name="LeftCollider" type="Area2D" parent="Camera2D" unique_id=137741008]
+position = Vector2(-564, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/LeftCollider" unique_id=574610539]
+position = Vector2(74, -1.5)
+shape = SubResource("RectangleShape2D_dojnb")
+
+[node name="RightCollider" type="Area2D" parent="Camera2D" unique_id=221392570]
+position = Vector2(420, -2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Camera2D/RightCollider" unique_id=1285978517]
+position = Vector2(74, -1.5)
+shape = SubResource("RectangleShape2D_dojnb")
+
+[connection signal="mouse_entered" from="Camera2D/LeftCollider" to="Camera2D" method="_on_left_collider_mouse_entered"]
+[connection signal="mouse_exited" from="Camera2D/LeftCollider" to="Camera2D" method="_on_left_collider_mouse_exited"]
+[connection signal="mouse_entered" from="Camera2D/RightCollider" to="Camera2D" method="_on_right_collider_mouse_entered"]
+[connection signal="mouse_exited" from="Camera2D/RightCollider" to="Camera2D" method="_on_right_collider_mouse_exited"]
