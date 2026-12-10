@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c22psnaouq31f"
-path="res://.godot/imported/Office(Bent).png-8e296790627b0bafb52955df9b9117ec.ctex"
+uid="uid://byquic4ympekp"
+path="res://.godot/imported/Door Sprite.png-1ab6b5501e0c25c20317901d7605b108.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Office(Bent).png"
-dest_files=["res://.godot/imported/Office(Bent).png-8e296790627b0bafb52955df9b9117ec.ctex"]
+source_file="res://Sprites/Door Sprite.png"
+dest_files=["res://.godot/imported/Door Sprite.png-1ab6b5501e0c25c20317901d7605b108.ctex"]
 
 [params]
 

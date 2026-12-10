@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cil407kkfv4kf"
-path="res://.godot/imported/Water Cooler.png-be28daf88cb2570023d5968658149ae7.ctex"
+uid="uid://oxirpjrq5e77"
+path="res://.godot/imported/r.png-2492420b8752d7b231a08e033cf8ae3b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Water Cooler.png"
-dest_files=["res://.godot/imported/Water Cooler.png-be28daf88cb2570023d5968658149ae7.ctex"]
+source_file="res://Sprites/r.png"
+dest_files=["res://.godot/imported/r.png-2492420b8752d7b231a08e033cf8ae3b.ctex"]
 
 [params]
 
