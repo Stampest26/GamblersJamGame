@@ -22,3 +22,8 @@ func _process(delta: float) -> void:
 	
 	if Input.is_action_just_pressed("Click"):
 		pass
+
+func _on_computer_input_event(viewport, event, shape_idx):
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			get_node("../ComputerOverlay").open_computer()
