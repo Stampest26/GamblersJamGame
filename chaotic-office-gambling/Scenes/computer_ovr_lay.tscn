@@ -72,14 +72,12 @@ theme = SubResource("Theme_55t7d")
 
 [node name="DesktopBG" type="ColorRect" parent="UI/Desktop" unique_id=994957747]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0.5019608, 0.5019608, 1)
+color = Color(0.3589074, 0.68009645, 0.7857255, 1)
 
 [node name="FilesBtn" type="Button" parent="UI/Desktop" unique_id=392516381]
 layout_mode = 1
@@ -88,10 +86,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -350.0
-offset_top = -15.5
-offset_right = 350.0
-offset_bottom = 15.5
+offset_left = -233.0
+offset_top = 234.0
+offset_right = -124.0
+offset_bottom = 293.5
 grow_horizontal = 2
 grow_vertical = 2
 text = "File Requests"
@@ -103,10 +101,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -350.0
-offset_top = -15.5
-offset_right = 350.0
-offset_bottom = 15.5
+offset_left = -370.0
+offset_top = 235.0
+offset_right = -253.0
+offset_bottom = 294.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "Customer Support"
@@ -118,13 +116,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -350.0
-offset_top = -15.5
-offset_right = 350.0
-offset_bottom = 15.5
+offset_left = -508.0
+offset_top = 234.0
+offset_right = -391.0
+offset_bottom = 294.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "Customer Support"
+text = "Blackjack.exe"
 
 [node name="Taskbar" type="Panel" parent="UI/Desktop" unique_id=525929849]
 layout_mode = 0
@@ -152,6 +150,7 @@ text = "12:30
 label_settings = SubResource("LabelSettings_erwvk")
 
 [node name="CompPanel" type="PanelContainer" parent="UI" unique_id=767495381]
+visible = false
 custom_minimum_size = Vector2(700, 450)
 layout_mode = 1
 anchors_preset = 8
