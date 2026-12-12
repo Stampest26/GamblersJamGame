@@ -84,8 +84,8 @@ texture = ExtResource("5_jw32o")
 [node name="ComputerOvrLay" parent="." unique_id=1349595848 instance=ExtResource("7_trn2v")]
 
 [node name="Computer" type="Sprite2D" parent="." unique_id=2018640118]
-position = Vector2(-96.999985, -162)
-scale = Vector2(1.3735632, 1.3075314)
+position = Vector2(-58.499985, -143.375)
+scale = Vector2(1.1522989, 1.1516736)
 texture = ExtResource("10_4kpch")
 
 [node name="Area2D" type="Area2D" parent="Computer" unique_id=2021169730 node_paths=PackedStringArray("CompOverlay")]
